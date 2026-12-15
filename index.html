@@ -1,14 +1,9 @@
 <!DOCTYPE html>
-<html>
-
-<!-- Mathjax Support -->
-<script type="text/javascript" async src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-MML-AM_CHTML">
-</script>
+<html lang="en">
 
 <head>
   <!-- Global site tag (gtag.js) - Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-QSRSZHJEZT"></script>
-
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
@@ -17,437 +12,417 @@
   </script>
 
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="theme-color" content="#fafafa">
+  <meta name="theme-color" content="#f8f9fb">
 
-  <title>Sumon Kanti Dey</title>
-  <!--   <meta name="description" content="Engineer Scientist. at  Leadbook">
- -->
-  <link rel="shortcut icon" href="/assets/favicon_round/favicon.ico">
-
-  <link rel="stylesheet" href="/assets/css/main.css">
+  <title>Sumon Kanti Dey | PhD Student, Emory University</title>
+  <meta name="description" content="Sumon Kanti Dey is a PhD student at Emory University researching trustworthy and human-centered AI for healthcare.">
   <link rel="canonical" href="/">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/fontawesome-all.min.css">
+  <link rel="stylesheet" href="/assets/css/academicons.min.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+
+  <link rel="shortcut icon" href="/assets/favicon_round/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon_round/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon_round/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon_round/favicon-16x16.png">
   <link rel="manifest" href="/assets/favicon_round/site.webmanifest">
-  <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Nunito" />
-  <script src="https://kit.fontawesome.com/f1a62b90a7.js" crossorigin="anonymous"></script>
-  <!-- CREATE SCROLLABLE CONTENT -->
-  <style>
-    /*stuff for the scrollbar*/
-    .scrollable {
-      height: 400px;
-      overflow-y: scroll;
-      margin: 20px auto;
-      margin-bottom: 5%;
-      padding: 15px;
-      border: 1px solid #ddd;
-      background: white;
-      border-radius: 12px;
-    }
-
-    .scrollarea-content {
-      min-height: 101%;
-    }
-
-    .scrollable ul {
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .scrollable li {
-      margin-bottom: 0;
-      padding: 5px 0;
-      border-bottom: 1px solid #f0f0f0;
-      font-size: 0.95rem;
-      line-height: 1.6;
-      color: #333;
-      margin-top: -2px;
-    }
-
-    .scrollable li:first-child {
-      margin-top: 0;
-    }
-
-    .scrollable br {
-      display: none;
-    }
-
-    .scrollable li:last-child {
-      border-bottom: none;
-    }
-
-    /* .scrollable li a {
-      color: #380ca8;
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    .scrollable li a:hover {
-      color: #2d0a7b;
-      text-decoration: underline;
-    } */
-
-    ::-webkit-scrollbar {
-      -webkit-appearance: none;
-      width: 10px;
-    }
-
-    ::-webkit-scrollbar-track {
-      background: #f5f5f5;
-      border-radius: 10px;
-    }
-
-    ::-webkit-scrollbar-thumb {
-      border-radius: 5px;
-      background-color: #999;
-    }
-
-    ::-webkit-scrollbar-thumb:hover {
-      background-color: #666;
-    }
-
-    /* Section headings styling */
-    h2 {
-      font-weight: 700;
-      letter-spacing: 0.5px;
-      font-size: 24px;
-      color: #222;
-    }
-
-    /* Top button styling */
-    #topBtn {
-      display: none;
-      position: fixed;
-      bottom: 30px;
-      right: 30px;
-      background-color: #380ca8;
-      color: white;
-      border: none;
-      border-radius: 8px;
-      padding: 12px 20px;
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.3s ease;
-      box-shadow: 0 4px 12px rgba(56, 12, 168, 0.2);
-      z-index: 100;
-    }
-
-    #topBtn:hover {
-      background-color: #2d0a7b;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 16px rgba(56, 12, 168, 0.3);
-    }
-
-    /* Footer styling */
-    /* Moved to main.css */.footer {}
-
-    /* Shared content column — keeps every section (bio, news, ...) aligned
-       to the same left/right edges below the intro card. */
-    .content-wrap {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 0 20px;
-      box-sizing: border-box;
-    }
-
-    /* Social icon hover behavior (was duplicated inline on every icon) */
-    .social a {
-      transition: all 0.3s ease;
-      color: #555;
-      display: inline-block;
-    }
-
-    .social a:hover,
-    .social a:focus-visible {
-      color: #380ca8;
-      transform: scale(1.15);
-    }
-
-    section + section,
-    .content-wrap + h2 {
-      margin-top: 40px;
-    }
-  </style>
-
 </head>
 
+<body class="site">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<body>
   <header class="site-header">
     <div class="wrapper">
-      <span class="site-title">
-
-        <strong>Sumon Kanti Dey</strong>
-      </span>
-      <nav class="site-nav">
+      <a class="site-title" href="#about">Sumon Kanti Dey<span class="dot">.</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
         <input type="checkbox" id="nav-trigger" class="nav-trigger">
-        <label for="nav-trigger">
+        <label for="nav-trigger" aria-label="Open menu">
           <span class="menu-icon">
-            <svg viewbox="0 0 18 15" width="18px" height="15px">
-              <path fill="#424242"
-                d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.031C17.335,0,18,0.665,18,1.484L18,1.484z">
-              </path>
-              <path fill="#424242"
-                d="M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0c0-0.82,0.665-1.484,1.484-1.484 h15.031C17.335,6.031,18,6.696,18,7.516L18,7.516z">
-              </path>
-              <path fill="#424242"
-                d="M18,13.516C18,14.335,17.335,15,16.516,15H1.484C0.665,15,0,14.335,0,13.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.031C17.335,12.031,18,12.696,18,13.516L18,13.516z">
-              </path>
+            <svg viewBox="0 0 18 15" width="18" height="15" aria-hidden="true">
+              <path fill="#424242" d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.031C17.335,0,18,0.665,18,1.484L18,1.484z"></path>
+              <path fill="#424242" d="M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0c0-0.82,0.665-1.484,1.484-1.484 h15.031C17.335,6.031,18,6.696,18,7.516L18,7.516z"></path>
+              <path fill="#424242" d="M18,13.516C18,14.335,17.335,15,16.516,15H1.484C0.665,15,0,14.335,0,13.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.031C17.335,12.031,18,12.696,18,13.516L18,13.516z"></path>
             </svg>
           </span>
         </label>
 
         <div class="trigger">
-          <!-- About -->
-          <a class="page-link" href="/" aria-current="page">About</a>
-          <!-- Blog -->
-          <a class="page-link" href="/blog/">Blog</a>
-          <!-- Pages -->
-          <a class="page-link" href="/projects/">Projects</a>
-          <!-- CV -->
-          <a class="page-link" href="/assets/pdf/Sumon_Kanti_Dey_Resume.pdf">Resume</a>
-          <a class="page-link" href="/publications/">Publications</a>
+          <a class="page-link" href="#about">About</a>
+          <a class="page-link" href="#news">News</a>
+          <a class="page-link" href="#research">Research</a>
+          <a class="page-link" href="#publications">Publications</a>
+          <a class="page-link" href="#projects">Projects</a>
+          <a class="page-link" href="#blog">Blog</a>
+          <a class="page-link" href="/assets/pdf/Sumon_Kanti_Dey_Resume.pdf" target="_blank" rel="noopener noreferrer">CV</a>
         </div>
       </nav>
     </div>
   </header>
 
+  <main id="main">
 
-  <!--Website header-->
-  <div id="introduction-wrapper">
-    <picture>
-      <source type="image/webp" srcset="/assets/img/sumon_headshot_200.webp 1x, /assets/img/sumon_headshot_400.webp 2x, /assets/img/sumon_headshot_600.webp 3x">
-      <img id="main-profile-pic" src="/assets/img/sumon_headshot_400.jpg" srcset="/assets/img/sumon_headshot_200.jpg 1x, /assets/img/sumon_headshot_400.jpg 2x, /assets/img/sumon_headshot_600.jpg 3x" width="200" height="200" decoding="async" fetchpriority="high" alt="Sumon Kanti Dey" style="box-shadow: 0 8px 24px rgba(56, 12, 168, 0.15); transition: all 0.3s ease; margin-top: 0; margin-bottom: 12px;">
-    </picture>
+    <!-- ================= About ================= -->
+    <section id="about" class="band intro" aria-labelledby="about-title">
+      <div class="container intro-grid">
+        <div class="intro-text">
+          <h1 id="about-title">Hi, I'm <span class="name">Sumon Kanti Dey</span></h1>
 
-    <div id="bio">
-      <h1 class="author_name" style="font-size: 32px; font-weight: 700; color: #222; margin-top: 0; margin-bottom: 8px;">Sumon Kanti Dey</h1>
-      <h3 class="author_school" style="display: inline-block; background-color: #f0ebfb; color: #380ca8; border: 1px solid #e0d6f7; font-weight: 600; font-size: 13px; padding: 6px 14px; border-radius: 20px; margin-top: 0; margin-bottom: 8px;">PhD Student, Emory University</h3>
-      <p style="font-size: 14px; color: #999; margin-bottom: 8px;">sdey26 AT emory DOT edu<br>sumonkantidey23 AT gmail.com</p>
-      <!-- <p style="margin: 0"> <i class="fa-solid fa-envelope fa-lg"></i> &nbsp; kak5 (at) williams (dot) edu</p> -->
-      <div class="social" style="margin-top: 12px;">
-        <span class="schol"><a href="https://www.semanticscholar.org/author/Katherine-A.-Keith/145137850"><i
-              class="ai ai-semantic-scholar-square ai-2x"></i></a> &nbsp;&nbsp; </span>
-        <span class="gh"><a href="https://scholar.google.com/citations?user=3wmPgEEAAAAJ&hl=en"><i
-              class="ai ai-google-scholar-square ai-2x"></i> </a> &nbsp;&nbsp; </span>
-        <span class="lin"><a href="https://www.linkedin.com/in/sumon-kanti-dey-96321b10b/"><i
-              class="fa-brands fa-linkedin fa-2x"></i></a> &nbsp;&nbsp;</span>
-        <span class="gh"><a href="https://github.com/SumonKantiDey"><i class="fa-brands fa-github fa-2x"></i></a>
-          &nbsp;&nbsp;</span>
-        <span class="twit"><a href="https://x.com/sumonkantidey23"><i class="fab fa-twitter-square fa-2x"></i></a>
-          &nbsp;&nbsp; </span>
+          <p>
+            I'm a third-year PhD student in Computer Science and Informatics at Emory University,
+            advised by <a href="https://azraismail.me/" target="_blank" rel="noopener noreferrer">Prof. Azra Ismail</a>.
+          </p>
+
+          <p>
+            My research focuses on <strong>trustworthy, human-centered AI for healthcare</strong>: rigorously
+            evaluating large language models and deploying them safely in sensitive, high-consequence health settings.
+            I build benchmarks, evaluation frameworks, and conversational AI systems, often multilingual and
+            voice-based, for domains such as sexual and reproductive health, women's health,
+            intimate partner violence, mental health, and substance use. My research spans:
+          </p>
+
+          <ul class="research-areas">
+            <li>LLM evaluation &amp; trustworthy health AI <a class="cite" href="https://aclanthology.org/2025.eval4nlp-1.11/" target="_blank" rel="noopener noreferrer">Eval4NLP'25</a></li>
+            <li>Human-centered &amp; responsible health AI<!-- [CHI '27, submitted] --></li>
+            <li>Multilingual &amp; multimodal health AI <a class="cite" href="https://www.jmir.org/2026/1/e86545/" target="_blank" rel="noopener noreferrer">JMIR'26</a></li>
+            <li>Conversational &amp; agentic AI for health</li>
+            <li>Health NLP &amp; social media <a class="cite" href="https://www.worldscientific.com/doi/10.1142/9789819824755_0002" target="_blank" rel="noopener noreferrer">PSB'26</a></li>
+          </ul>
+
+          <p>
+            Earlier, I worked on Bengali NLP and online hate-speech detection
+            <a class="cite" href="https://ieeexplore.ieee.org/abstract/document/9564230/" target="_blank" rel="noopener noreferrer">DSAA'21</a>
+            <a class="cite" href="https://arxiv.org/pdf/2204.10196.pdf" target="_blank" rel="noopener noreferrer">SPELLL'22</a>,
+            which shaped my interest in culturally aware language technologies.
+          </p>
+
+          <nav class="btn-row" aria-label="Contact and profiles">
+            <!-- The mailto link is assembled by script to keep the address away from scrapers -->
+            <a class="btn btn--primary js-email" href="#about" data-user="sdey26" data-domain="emory.edu"><i class="far fa-envelope" aria-hidden="true"></i>Email</a>
+            <a class="btn" href="https://scholar.google.com/citations?user=3wmPgEEAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar" aria-hidden="true"></i>Scholar</a>
+            <a class="btn" href="https://github.com/SumonKantiDey" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+            <a class="btn" href="https://www.linkedin.com/in/sumon-kanti-dey-96321b10b/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
+            <a class="btn" href="https://x.com/sumonkantidey23" target="_blank" rel="noopener noreferrer"><svg class="icon-x" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>X</a>
+            <a class="btn" href="/assets/pdf/Sumon_Kanti_Dey_Resume.pdf" target="_blank" rel="noopener noreferrer"><i class="far fa-file-alt" aria-hidden="true"></i>CV</a>
+            <!-- TODO: add Semantic Scholar once the correct profile URL is known -->
+          </nav>
+
+          <p class="callout"><span aria-hidden="true">👋</span><span>Looking for <strong>Summer 2027 research internships</strong> in LLM evaluation and trustworthy health AI, and always happy to discuss collaborations.</span></p>
+        </div>
+
+        <div class="intro-photo">
+          <picture>
+            <source type="image/webp" srcset="/assets/img/sumon_portrait_240.webp 1x, /assets/img/sumon_portrait_480.webp 2x, /assets/img/sumon_portrait_720.webp 3x">
+            <img src="/assets/img/sumon_portrait_480.jpg" srcset="/assets/img/sumon_portrait_240.jpg 1x, /assets/img/sumon_portrait_480.jpg 2x, /assets/img/sumon_portrait_720.jpg 3x" width="240" height="300" decoding="async" fetchpriority="high" alt="Portrait of Sumon Kanti Dey">
+          </picture>
+        </div>
       </div>
+    </section>
+
+    <!-- ================= News ================= -->
+    <section id="news" class="band" aria-labelledby="news-title">
+      <div class="container">
+        <h2 id="news-title">News</h2>
+        <p class="band-intro">Recent papers, awards and milestones.</p>
+
+        <ul class="news card">
+          <li><time datetime="2026-02">Feb 2026</time><span class="emoji" aria-hidden="true">📝</span>
+            <span>Paper on <a href="https://www.jmir.org/2026/1/e86545/" target="_blank" rel="noopener noreferrer">intent in code-mixed sexual &amp; reproductive health queries</a> accepted at <span class="chip">JMIR</span></span></li>
+          <li><time datetime="2026-01">Jan 2026</time><span class="emoji" aria-hidden="true">🤝</span>
+            <span>Co-organizing <a href="https://healthlanguageprocessing.org/smm4h-2026/" target="_blank" rel="noopener noreferrer">SMM4H'26 Shared Task 7</a> on substance-use impacts in social media, co-located with <span class="chip">ACL 2026</span></span></li>
+          <li><time datetime="2025-11">Nov 2025</time><span class="emoji" aria-hidden="true">🎓</span>
+            <span>Selected for the <a href="https://med.emory.edu/departments/biomedical-informatics/research/caire/fellowship.html" target="_blank" rel="noopener noreferrer">CAIRE Fellowship</a> (Center for AI in Reproductive Health), Emory University</span></li>
+          <li><time datetime="2025-11">Nov 2025</time><span class="emoji" aria-hidden="true">🎤</span>
+            <span><a href="https://aclanthology.org/2025.eval4nlp-1.11.pdf" target="_blank" rel="noopener noreferrer">Beyond the Rubric</a> accepted as an <strong>Oral</strong> at <span class="chip">Eval4NLP @ AACL 2025</span></span></li>
+          <li><time datetime="2025-11">Nov 2025</time><span class="emoji" aria-hidden="true">🏆</span>
+            <span>Received the <span class="chip">PSB 2026</span> Travel Award</span></li>
+          <li><time datetime="2025-08">Aug 2025</time><span class="emoji" aria-hidden="true">📝</span>
+            <span>Paper on <a href="https://arxiv.org/pdf/2508.19467" target="_blank" rel="noopener noreferrer">substance-use named entity recognition</a> accepted as an <strong>Oral</strong> at <span class="chip">PSB 2026</span></span></li>
+        </ul>
+
+        <details class="more">
+          <summary><span class="when-closed">Older news</span><span class="when-open">Show less</span></summary>
+          <ul class="news card">
+            <li><time datetime="2025-06">Jun 2025</time><span class="emoji" aria-hidden="true">📝</span>
+              <span><a href="https://workshop-proceedings.icwsm.org/pdf/2025_59.pdf" target="_blank" rel="noopener noreferrer">CareLab system paper</a> on insomnia detection and food-safety extraction accepted at <span class="chip">SMM4H @ ICWSM 2025</span></span></li>
+            <li><time datetime="2024-08">Aug 2024</time><span class="emoji" aria-hidden="true">🎒</span>
+              <span>Started my PhD in Computer Science and Informatics at Emory University</span></li>
+            <li><time datetime="2024-04">Apr 2024</time><span class="emoji" aria-hidden="true">💼</span>
+              <span>Joined <a href="https://joinhorizons.com/" target="_blank" rel="noopener noreferrer">Horizons Global Technology</a> as a Data Engineer</span></li>
+            <li><time datetime="2024-02">Feb 2024</time><span class="emoji" aria-hidden="true">📝</span>
+              <span><a href="https://arxiv.org/pdf/2410.10229" target="_blank" rel="noopener noreferrer">BanglaQuAD</a>, a Bengali open-domain QA dataset, accepted at <span class="chip">LREC-COLING 2024</span></span></li>
+            <li><time datetime="2023-03">Mar 2023</time><span class="emoji" aria-hidden="true">💼</span>
+              <span>Joined <a href="https://evco.global/" target="_blank" rel="noopener noreferrer">Strides DST (EVCo)</a> as a Data Engineer</span></li>
+            <li><time datetime="2022-10">Oct 2022</time><span class="emoji" aria-hidden="true">📝</span>
+              <span><a href="https://arxiv.org/pdf/2204.10196.pdf" target="_blank" rel="noopener noreferrer">Multimodal hate-speech detection from Bengali memes</a> accepted at <span class="chip">SPELLL 2022</span></span></li>
+            <li><time datetime="2021-07">Jul 2021</time><span class="emoji" aria-hidden="true">📝</span>
+              <span><a href="https://arxiv.org/pdf/2012.14353.pdf" target="_blank" rel="noopener noreferrer">DeepHateExplainer</a> accepted at <span class="chip">IEEE DSAA 2021</span></span></li>
+            <li><time datetime="2020-06">Jun 2020</time><span class="emoji" aria-hidden="true">🥇</span>
+              <span>Became a Kaggle Competitions Expert</span></li>
+            <li><time datetime="2020-04">Apr 2020</time><span class="emoji" aria-hidden="true">💼</span>
+              <span>Joined <a href="https://www.leadbook.com/" target="_blank" rel="noopener noreferrer">Leadbook</a> as a Data Scientist</span></li>
+            <li><time datetime="2019-10">Oct 2019</time><span class="emoji" aria-hidden="true">🎙️</span>
+              <span>Gave a talk on career paths for CS graduates at <a href="https://nstu.edu.bd/department/cste" target="_blank" rel="noopener noreferrer">Noakhali S&amp;T University</a></span></li>
+            <li><time datetime="2019-03">Mar 2019</time><span class="emoji" aria-hidden="true">💼</span>
+              <span>Joined <a href="https://hifi.com.bd/" target="_blank" rel="noopener noreferrer">HiFi Digital</a> as a Python Developer</span></li>
+            <li><time datetime="2018-12">Dec 2018</time><span class="emoji" aria-hidden="true">🎓</span>
+              <span>Completed my B.Sc. in Computer Science</span></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- ================= Current research ================= -->
+    <section id="research" class="band" aria-labelledby="research-title">
+      <div class="container">
+        <h2 id="research-title">Current Research</h2>
+        <p class="band-intro">What I'm working on now.</p>
+
+        <!-- Optional status chip for special cases: <span class="status review">Under review</span> (don't name the venue while under anonymous review) -->
+        <ul class="research-grid card">
+          <li class="research-card">
+            <h3>SRHBench: Multilingual Benchmarking for Women's Health AI</h3>
+            <p>A multilingual benchmark for women's and sexual and reproductive health AI, scoring medical accuracy, safety, cultural alignment, clarity, and practical usefulness.</p>
+            <div class="topics"><span>LLM Evaluation</span><span>Benchmarking</span><span>Women's Health</span></div>
+          </li>
+          <li class="research-card">
+            <h3>Multilingual Voice Benchmarking for Health AI</h3>
+            <p>Voice-based evaluation resources in Hindi, Hinglish, Marathi, and Minglish to test how health AI holds up across languages, code-mixing, and speech.</p>
+            <div class="topics"><span>Voice AI</span><span>Multilingual AI</span><span>Health NLP</span></div>
+          </li>
+          <li class="research-card">
+            <h3>Agentic LLM-as-a-Judge for Healthcare Evaluation</h3>
+            <p>An agentic evaluation framework that makes LLM-as-a-judge assessment of health AI systems more structured, multidimensional, and reliable.</p>
+            <div class="topics"><span>Agentic AI</span><span>LLM-as-a-Judge</span><span>Evaluation</span></div>
+          </li>
+          <li class="research-card">
+            <h3>Voice Agents for Sensitive Health Interviews</h3>
+            <p>Voice-based conversational agents for structured interviews on intimate partner violence and mental health, designed for safety, privacy, and human oversight.</p>
+            <div class="topics"><span>Conversational AI</span><span>Voice AI</span><span>Responsible AI</span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= Publications ================= -->
+    <section id="publications" class="band" aria-labelledby="pubs-title">
+      <div class="container">
+        <h2 id="pubs-title">Publications</h2>
+        <p class="band-intro">Selected work below. See <a href="https://scholar.google.com/citations?user=3wmPgEEAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a> for citations.</p>
+
+        <div class="card pub-panel">
+        <!-- Selected papers. Figures live in /assets/img/papers/ (300px and 600px versions). -->
+        <ol class="selected">
+          <li class="sel">
+            <a class="sel-figure" href="https://www.jmir.org/2026/1/e86545/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="/assets/img/papers/jmir_300.webp 1x, /assets/img/papers/jmir_600.webp 2x"><img src="/assets/img/papers/jmir_600.png" srcset="/assets/img/papers/jmir_300.png 1x, /assets/img/papers/jmir_600.png 2x" alt="" loading="lazy"></picture></a>
+            <div>
+              <div class="pub-chips"><span class="chip chip--sm">JMIR 2026</span></div>
+              <a class="pub-title" href="https://www.jmir.org/2026/1/e86545/" target="_blank" rel="noopener noreferrer">Understanding User Intent in Code-Mixed Sexual and Reproductive Health Queries in Urban India: A Hierarchical Classification Approach using LLMs</a>
+              <div class="pub-authors"><strong class="me">Sumon Kanti Dey</strong>, S Manvi, Aradhana Thapa, Meet Shah, Zeel Mehta, Shraddha Kale Kapile, Tanvi Divate, Suhani Jalota, Azra Ismail</div>
+              <div class="pub-venue">Journal of Medical Internet Research (JMIR), 2026</div>
+              <div class="pub-links">
+                <a href="https://www.jmir.org/2026/1/e86545/" target="_blank" rel="noopener noreferrer"><i class="far fa-file-alt" aria-hidden="true"></i>Paper</a>
+                <a href="https://github.com/EmoryCareLab/hierarchical-srh-intent" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>Code</a>
+              </div>
+            </div>
+          </li>
+          <li class="sel">
+            <a class="sel-figure is-tinted" href="https://aclanthology.org/2025.eval4nlp-1.11.pdf" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="/assets/img/papers/eval4nlp_full_200.webp 1x, /assets/img/papers/eval4nlp_full_400.webp 2x"><img class="fig-whole" src="/assets/img/papers/eval4nlp_full_400.png" srcset="/assets/img/papers/eval4nlp_full_200.png 1x, /assets/img/papers/eval4nlp_full_400.png 2x" alt="" loading="lazy"></picture></a>
+            <div>
+              <div class="pub-chips"><span class="chip chip--sm">Eval4NLP @ AACL 2025</span><span class="chip chip--sm chip--gold">Oral</span></div>
+              <a class="pub-title" href="https://aclanthology.org/2025.eval4nlp-1.11.pdf" target="_blank" rel="noopener noreferrer">Beyond the Rubric: Cultural Misalignment in LLM Benchmarks for Sexual and Reproductive Health</a>
+              <div class="pub-authors"><strong class="me">Sumon Kanti Dey</strong>, S Manvi, Zeel Mehta, Meet Shah, Unnati Agrawal, Suhani Jalota, Azra Ismail</div>
+              <div class="pub-venue">AACL Workshop on Evaluation and Comparison of NLP Systems (Eval4NLP), 2025</div>
+              <div class="pub-links">
+                <a href="https://aclanthology.org/2025.eval4nlp-1.11.pdf" target="_blank" rel="noopener noreferrer"><i class="far fa-file-alt" aria-hidden="true"></i>Paper</a>
+                <a href="https://github.com/SumonKantiDey/healthbench-srh-eval" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>Code</a>
+              </div>
+            </div>
+          </li>
+          <li class="sel">
+            <a class="sel-figure" href="https://arxiv.org/pdf/2508.19467" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="/assets/img/papers/psb_300.webp 1x, /assets/img/papers/psb_600.webp 2x"><img src="/assets/img/papers/psb_600.png" srcset="/assets/img/papers/psb_300.png 1x, /assets/img/papers/psb_600.png 2x" alt="" loading="lazy"></picture></a>
+            <div>
+              <div class="pub-chips"><span class="chip chip--sm">PSB 2026</span><span class="chip chip--sm chip--gold">Oral</span><span class="chip chip--sm chip--gold">Travel Award</span></div>
+              <a class="pub-title" href="https://www.worldscientific.com/doi/10.1142/9789819824755_0002" target="_blank" rel="noopener noreferrer">Inference Gap in Domain Expertise and Machine Intelligence in Named Entity Recognition: Creation of and Insights from a Substance Use-related Dataset</a>
+              <div class="pub-authors"><strong class="me">Sumon Kanti Dey</strong>, Jeanne M Powell, Azra Ismail, Jeanmarie Perrone, Abeed Sarker</div>
+              <div class="pub-venue">Pacific Symposium on Biocomputing (PSB), 2026</div>
+              <div class="pub-links">
+                <a href="https://www.worldscientific.com/doi/10.1142/9789819824755_0002" target="_blank" rel="noopener noreferrer"><i class="far fa-file-alt" aria-hidden="true"></i>Paper</a>
+                <a href="https://github.com/SumonKantiDey/Reddit_Impacts_NER" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>Code</a>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+        <!-- Full list: add new papers at the top of the right year -->
+        <details class="more">
+          <summary><span class="when-closed">All publications (7)</span><span class="when-open">Hide full list</span></summary>
+          <div class="card pub-all">
+            <h3>2026</h3>
+            <ol class="pub-list">
+              <li class="pub">
+                <a class="pub-title" href="https://www.jmir.org/2026/1/e86545/" target="_blank" rel="noopener noreferrer">Understanding User Intent in Code-Mixed Sexual and Reproductive Health Queries in Urban India: A Hierarchical Classification Approach using LLMs</a>
+                <div class="pub-authors"><strong class="me">Sumon Kanti Dey</strong>, S Manvi, Aradhana Thapa, Meet Shah, Zeel Mehta, Shraddha Kale Kapile, Tanvi Divate, Suhani Jalota, Azra Ismail</div>
+                <div class="pub-venue">Journal of Medical Internet Research (JMIR), 2026</div>
+              </li>
+              <li class="pub">
+                <a class="pub-title" href="https://www.worldscientific.com/doi/10.1142/9789819824755_0002" target="_blank" rel="noopener noreferrer">Inference Gap in Domain Expertise and Machine Intelligence in Named Entity Recognition: Creation of and Insights from a Substance Use-related Dataset</a>
+                <div class="pub-authors"><strong class="me">Sumon Kanti Dey</strong>, Jeanne M Powell, Azra Ismail, Jeanmarie Perrone, Abeed Sarker</div>
+                <div class="pub-venue">Pacific Symposium on Biocomputing (PSB), 2026 <span class="chip chip--sm chip--gold">Oral</span></div>
+              </li>
+            </ol>
+            <h3>2025</h3>
+            <ol class="pub-list">
+              <li class="pub">
+                <a class="pub-title" href="https://aclanthology.org/2025.eval4nlp-1.11.pdf" target="_blank" rel="noopener noreferrer">Beyond the Rubric: Cultural Misalignment in LLM Benchmarks for Sexual and Reproductive Health</a>
+                <div class="pub-authors"><strong class="me">Sumon Kanti Dey</strong>, S Manvi, Zeel Mehta, Meet Shah, Unnati Agrawal, Suhani Jalota, Azra Ismail</div>
+                <div class="pub-venue">AACL Workshop on Evaluation and Comparison of NLP Systems (Eval4NLP), 2025 <span class="chip chip--sm chip--gold">Oral</span></div>
+              </li>
+              <li class="pub">
+                <a class="pub-title" href="https://workshop-proceedings.icwsm.org/pdf/2025_59.pdf" target="_blank" rel="noopener noreferrer">CareLab at #SMM4H-HeaRD 2025: Insomnia Detection and Food Safety Event Extraction with Domain-Aware Transformers</a>
+                <div class="pub-authors">Zihan Liang*, Ziwen Pan*, <strong class="me">Sumon Kanti Dey</strong>, Azra Ismail</div>
+                <div class="pub-venue">SMM4H-HeaRD Workshop and Shared Tasks, co-located with AAAI ICWSM 2025</div>
+              </li>
+            </ol>
+            <h3>2024</h3>
+            <ol class="pub-list">
+              <li class="pub">
+                <a class="pub-title" href="https://arxiv.org/pdf/2410.10229" target="_blank" rel="noopener noreferrer">BanglaQuAD: A Bengali Open-domain Question Answering Dataset</a>
+                <div class="pub-authors">Md Rashad Al Hasan Rony, Sudipto Kumar Shaha, Rakib Al Hasan, <strong class="me">Sumon Kanti Dey</strong>, Amzad Hossain Rafi, Ashraf Hasan Sirajee, Jens Lehmann</div>
+                <div class="pub-venue">LREC-COLING 2024</div>
+              </li>
+            </ol>
+            <h3>2022</h3>
+            <ol class="pub-list">
+              <li class="pub">
+                <a class="pub-title" href="https://arxiv.org/pdf/2204.10196.pdf" target="_blank" rel="noopener noreferrer">Multimodal Hate Speech Detection from Bengali Memes and Texts</a>
+                <div class="pub-authors">Md. Rezaul Karim, <strong class="me">Sumon Kanti Dey</strong>, Tanhim Islam, Md. Shajalal, Bharathi Raja Chakravarthi</div>
+                <div class="pub-venue">Speech &amp; Language Technology for Low-resource Languages (SPELLL), 2022</div>
+              </li>
+            </ol>
+            <h3>2021</h3>
+            <ol class="pub-list">
+              <li class="pub">
+                <a class="pub-title" href="https://arxiv.org/pdf/2012.14353.pdf" target="_blank" rel="noopener noreferrer">DeepHateExplainer: Explainable Hate Speech Detection in Under-resourced Bengali Language</a>
+                <div class="pub-authors">Md. Rezaul Karim, <strong class="me">Sumon Kanti Dey</strong>, Sagor Sarker, Mehadi Hasan Menon, Kabir Hossain, Bharathi Raja Chakravarthi, Md. Azam Hossain, Stefan Decker</div>
+                <div class="pub-venue">IEEE Data Science and Advanced Analytics (DSAA), 2021</div>
+              </li>
+            </ol>
+          </div>
+        </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Projects ================= -->
+    <section id="projects" class="band" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title">Projects</h2>
+        <p class="band-intro">ML and NLP projects.</p>
+
+        <ul class="projects card">
+          <li class="project card">
+            <a class="project-thumb" href="/projects/1_project/" tabindex="-1" aria-hidden="true"><img src="https://raw.githubusercontent.com/SumonKantiDey/Draw-Grapheme/master/templates/static/image/demo.gif" alt="" loading="lazy"></a>
+            <div class="project-body">
+              <a class="project-title" href="/projects/1_project/">Bengali Handwritten Grapheme Classification</a>
+            </div>
+          </li>
+          <li class="project card">
+            <a class="project-thumb" href="https://github.com/SumonKantiDey/Kaggle-Competitions/tree/master/Quora%20Insincere%20Questions%20Classification" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/Quora.jpeg" alt="" loading="lazy"></a>
+            <div class="project-body">
+              <a class="project-title" href="https://github.com/SumonKantiDey/Kaggle-Competitions/tree/master/Quora%20Insincere%20Questions%20Classification" target="_blank" rel="noopener noreferrer">Quora Insincere Questions Classification</a>
+            </div>
+          </li>
+          <li class="project card">
+            <a class="project-thumb" href="https://github.com/SumonKantiDey/Constraint-AAAI2021-COVID19-Fake-News-Detection-in-English" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="/assets/img/resize-wordcloud.png" alt="" loading="lazy"></a>
+            <div class="project-body">
+              <a class="project-title" href="https://github.com/SumonKantiDey/Constraint-AAAI2021-COVID19-Fake-News-Detection-in-English" target="_blank" rel="noopener noreferrer">COVID-19 Fake News Detection</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= Blog ================= -->
+    <section id="blog" class="band" aria-labelledby="blog-title">
+      <div class="container">
+        <h2 id="blog-title">Blog</h2>
+        <p class="band-intro">Occasional notes on data science and NLP.</p>
+
+        <ul class="posts card">
+          <li class="post"><a href="/blog/2021/last 10 days of may 2021/"><time datetime="2021-05-30">May 30, 2021</time><span class="post-title">Last 10 Days of May 2021<span class="post-tag">Personal</span></span><span class="post-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li class="post"><a href="/blog/2020/love at first sight/"><time datetime="2020-06-14">Jun 14, 2020</time><span class="post-title">What influences love at first sight<span class="post-tag">Data analysis</span></span><span class="post-arrow" aria-hidden="true">&rarr;</span></a></li>
+          <li class="post"><a href="/blog/2020/onehotencoding-ngrams/"><time datetime="2020-05-30">May 30, 2020</time><span class="post-title">Shortcomings of one-hot encoding &amp; n-gram features in text classification<span class="post-tag">NLP</span></span><span class="post-arrow" aria-hidden="true">&rarr;</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Sumon Kanti Dey · <a class="js-email" href="#about" data-user="sdey26" data-domain="emory.edu"><span class="js-email-text">sdey26 AT emory DOT edu</span></a> · Last updated Dec 2026</span>
+      <span class="footer-links">
+        <a href="https://scholar.google.com/citations?user=3wmPgEEAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Scholar</a>
+        <a href="https://github.com/SumonKantiDey" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/sumon-kanti-dey-96321b10b/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </span>
     </div>
-  </div>
+  </footer>
 
-  <div id="main" class="content-wrap" style="margin-top: 40px;">
-    <!-- Main bio -->
-    <div>
-      <p style="line-height: 1.75; font-size: 16px; color: #333; max-width: 100%; letter-spacing: 0.3px; margin-bottom: 20px;">
+  <button id="topBtn" type="button" title="Back to top" aria-label="Back to top">↑</button>
 
-        👋 Hi, I am <strong>Sumon Kanti Dey</strong>, a third-year PhD student in Computer Science and Informatics at
-        Emory University, fortunate to be advised by
-        <a href="https://azraismail.me/" target="_blank">Prof. Azra Ismail</a>. My research focuses on <strong>trustworthy and human-centered AI for healthcare</strong>,
-        with an emphasis on rigorously evaluating and safely deploying large language models in
-        <strong>sensitive and high-consequence health contexts</strong>. 
-
-        <br><br>
-
-        <!-- My research focuses on developing and evaluating
-        <strong>trustworthy AI for sensitive and high-consequence healthcare contexts</strong>.
-        I am particularly interested in evaluation approaches that move beyond conventional model accuracy to
-        consider
-        <strong>safety, cultural and contextual relevance, practical usefulness, and human judgment</strong>. -->
-
-  
-        
-        <!-- I am particularly interested in evaluation approaches that move beyond conventional model accuracy to consider<strong> safety, cultural and contextual relevance, practical usefulness, and human judgment</strong>. -->
-
-        <!-- <br><br> -->
-
-        My work spans
-        <strong>LLM Evaluation &amp; Trustworthy Health AI</strong>
-        [<a class="citation-link" href="https://aclanthology.org/2025.eval4nlp-1.11/" target="_blank">Eval4NLP'25</a>],
-
-        <strong>Human-Centered &amp; Responsible Health AI</strong>
-        <!-- [CHI ’27, submitted] -->,
-
-        <strong>Multilingual &amp; Multimodal Health AI</strong>
-        [<a class="citation-link" href="https://www.jmir.org/2026/1/e86545/" target="_blank">JMIR'26</a>],
-
-        <strong>Conversational &amp; Agentic AI for Health</strong>,
-
-        and <strong>Health NLP &amp; Social Media</strong>
-        [<a class="citation-link" href="https://www.worldscientific.com/doi/10.1142/9789819824755_0002" target="_blank">PSB'26</a>].
-
-        <br><br>
-        Across these areas, I develop benchmarks, evaluation frameworks, multilingual and voice-based resources, and
-        conversational AI systems for <strong>diverse healthcare settings</strong>,
-        including sexual and reproductive health, intimate partner violence, mental health, substance use, and
-        women's health.
-        My broader goal is to create healthcare AI that can operate <strong>safely, meaningfully, and responsibly in
-          real-world settings</strong>.
-
-        <br><br>
-
-        My earlier research explored <strong>Bengali NLP and online hate-speech detection</strong>
-        [<a class="citation-link" href="https://ieeexplore.ieee.org/abstract/document/9564230/" target="_blank">DSAA'21</a>,
-        <a class="citation-link" href="https://d1wqtxts1xzle7.cloudfront.net/113763040/2204-libre.pdf?1714047631=&response-content-disposition=inline%3B+filename%3DMultimodal_Hate_Speech_Detection_from_Be.pdf&Expires=1789385396&Signature=WhjqNWVcU1uePzxQFU0~x-J9Gvq70ES6lVq2CsH6gaVSRtp3lEeEVL8EHxNCsi1XVLQ~ho4AsSydzb598zNKgZvILsBL7i~4U7lxkjmDPPkHOx1fsuGkyKi7FKBw1LNrcVdSVF40pnP7Xm4DKpGh9L7E1G~uBsD8C0Oat6efc3tVYFrmiLETxW90W6j9tGXKxhp1ud1aK5kUJvweWRmdd9jcbbZTpLqQ3NMn1MqX2WibDnVZw-eMJ9xieUz9D2MjuIw2zXtunodhk15egL64dnYn4w~XfXUw25Toj4gQLb9fx2gKa3lXV367qGkqtOlO-3dgr4~G6sU7veG-QVLaXA__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA" target="_blank">SPELLL'22</a>],
-        which helped shape my broader interest in socially consequential and culturally aware language technologies.
-      </p>
-    </div>
-  </div>
-
-  <div class="content-wrap">
-    <h2 style="text-align: left; margin-top: 30px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #222; color: #222;">Recent News</h2>
-    <div class="scrollable">
-    <div id='scrollarea-content'>
-      <ul>
-        <li>
-          Feb 18, 2026 &mdash; Our work <a href="https://pubmed.ncbi.nlm.nih.gov/41719474/"
-            target="_blank">Understanding User Intent in Code-Mixed Sexual and Reproductive Health Queries in Urban India: A Hierarchical Classification Approach using LLMs</a> has been accepted to Journal of Medical Internet Research (JMIR).
-        </li>
-        <br>
-        <li>
-          Jan 11, 2026 &mdash; Co-organizer <a href="https://healthlanguageprocessing.org/smm4h-2026/"> SMM4H'26 Shared Task 7: Extraction of Social and Clinical Impacts of Substance Use from Social Media Posts </a>, co-located with ACL 2026.
-        </li>
-        <br>
-        <li>
-          Nov 15, 2025 &mdash; Selected for the <a href="https://med.emory.edu/departments/biomedical-informatics/research/caire/fellowship.html">Center for AI in Reproductive Health (CAIRE) Fellowship</a>, Emory University.
-        </li>
-        <br>
-        <li>
-          Nov 11, 2025 &mdash; Our work <a href="https://aclanthology.org/2025.eval4nlp-1.11.pdf"
-            target="_blank">Beyond the Rubric: Cultural Misalignment in LLM Benchmarks for Sexual and Reproductive Health</a> has been accepted to Eval4NLP@AACL'2025
-        </li>
-        <br>
-        <li> 
-          Nov 03, 2025 &mdash; <strong>Selected for the PSB 2026 Travel Award.</strong>
-        </li>
-        <br>
-         <li>
-          Aug 09, 2025 &mdash; Our work <a href="https://www.worldscientific.com/doi/pdf/10.1142/9789819824755_0002"
-            target="_blank">Inference Gap in Domain Expertise and Machine Intelligence in Named Entity Recognition: Creation of and Insights from a Substance Use-related Dataset</a> has been accepted to Pacific Symposium on Biocomputing (PSB) 2026
-        </li>
-        <br>
-        <li>
-          Jun 22, 2025 &mdash; Our paper titled <a href="https://workshop-proceedings.icwsm.org/pdf/2025_59.pdf"
-            target="_blank">CareLab at #SMM4H-HeaRD 2025: Insomnia Detection and Food Safety Event Extraction with Domain-Aware Transformers</a> has been accepted to SMM4H 2025@AAAI ICWSM
-        </li>
-        <br>
-        <li>
-          Augest 15,2024 &mdash; Started my PhD in Computer Science and Informatics at Emory University.
-        </li>
-        <br>
-        <li>
-          April 1, 2024 &mdash; I began my role as a Data Engineer at <a href="https://joinhorizons.com/">Horizons
-            Global Technology Pte. Ltd</a>.
-        </li>
-        <br>
-        <li>
-          Feb 20, 2024 &mdash; Our work on <strong style="color: black;">BanglaQuAD: A Bengali Open-domain Question
-            Answering
-            Dataset </strong> got accepted for presentation at <a href="https://lrec-coling-2024.org/">LREC-COLING
-            2024</a>. Preprint coming soon!
-        </li>
-        <br>
-        <li>
-          March 15, 2023 &mdash; I have joined as a Data Engineer at <a href="https://evco.global/">Strides DST Pte. Ltd
-            (EVCo)</a>.
-        </li>
-        <br>
-        <li>
-          October 25, 2022 &mdash; Our paper on <a href="https://arxiv.org/pdf/2204.10196.pdf"
-            target="_blank">Multimodal Hate Speech Detection from Bengali Memes and Texts </a> has been accepted to
-          (SPELLL,2022).
-
-        </li>
-        <br>
-        <li>
-          July 26, 2021 &mdash; Our paper on <a href="https://arxiv.org/pdf/2012.14353.pdf"
-            target="_blank">DeepHateExplainer: Explainable Hate Speech Detection in Under-resourced Bengali Language</a>
-          has been accepted to IEEE (DSAA'2021).
-        </li>
-        <br>
-        <li>
-          June 25, 2020 &mdash; Become Kaggle Competition Expert 🤘
-        </li>
-        <br>
-        <li>
-          April 2 2020 &mdash; I have joined as a Data Scientist at <a href="https://www.leadbook.com/" target="_blank">
-            Leadbook Pte. Ltd</a>.
-        </li>
-        <br>
-        <li>
-          October 19, 2019 &mdash; Delivered a talk on career choices for aspiring Computer Science graduates at <a
-            href="https://nstu.edu.bd/department/cste" target="_blank">Noakhali S&T University</a>
-        </li>
-        <li>
-          March 9 2019 &mdash; Started working as a Full-Time Python Developer at at <a href="https://hifi.com.bd/"
-            target="_blank">HiFi
-            Digital Ltd</a>.
-        </li>
-        <br>
-        <li>
-          December 17, 2018 &mdash; Completed Under-Grad studies with major in <b>Computer Science</b> 🎉.
-        </li>
-      </ul>
-      <button onclick="topFunction()" id="topBtn" title="Go to top">Top</button>
-      <script>
-        // Get the button
-        let mybutton = document.getElementById("topBtn");
-
-        // When the user scrolls down 20px from the top of the document, show the button
-        window.onscroll = function () { scrollFunction() };
-
-        function scrollFunction() {
-          if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
-            mybutton.style.display = "block";
-          } else {
-            mybutton.style.display = "none";
-          }
-        }
-
-        // When the user clicks on the button, scroll to the top of the document
-        function topFunction() {
-          document.body.scrollTop = 0;
-          document.documentElement.scrollTop = 0;
-        }
-      </script>
-    </div>
-  </div>
+  <script>
+    (function () {
+      // Email: build the mailto link at runtime
+      var email = 'sdey26' + '@' + 'emory.edu';
+      document.querySelectorAll('.js-email').forEach(function (a) {
+        a.href = 'mailto:' + a.dataset.user + '@' + a.dataset.domain;
+      });
+      document.querySelectorAll('.js-email-text').forEach(function (el) { el.textContent = email; });
 
 
-  <div class="footer">
-    © Copyright 2024 <strong>Sumon Kanti Dey</strong>. All rights reserved.
-  </div>
+      // Back-to-top button
+      var topBtn = document.getElementById('topBtn');
+      window.addEventListener('scroll', function () {
+        topBtn.style.display = window.scrollY > 400 ? 'block' : 'none';
+      }, { passive: true });
+      topBtn.addEventListener('click', function () { window.scrollTo({ top: 0 }); });
 
-  <!-- Load jQuery -->
-  <script src="//code.jquery.com/jquery-1.12.4.min.js"></script>
+      // Close the mobile menu after picking a section
+      var trigger = document.getElementById('nav-trigger');
+      document.querySelectorAll('.site-nav .page-link').forEach(function (a) {
+        a.addEventListener('click', function () { trigger.checked = false; });
+      });
 
-  <!-- Load Common JS -->
-  <script src="/assets/js/common.js"></script>
+      // Highlight the nav link of the section currently in view
+      var links = {};
+      document.querySelectorAll('.site-nav .page-link[href^="#"]').forEach(function (a) {
+        links[a.getAttribute('href').slice(1)] = a;
+      });
+      var sections = Object.keys(links).map(function (id) { return document.getElementById(id); });
+      function setActive() {
+        var y = window.scrollY + window.innerHeight * 0.35, current = sections[0];
+        sections.forEach(function (s) { if (s.offsetTop <= y) current = s; });
+        if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) current = sections[sections.length - 1];
+        Object.keys(links).forEach(function (id) {
+          var on = id === current.id;
+          links[id].classList.toggle('is-active', on);
+          if (on) links[id].setAttribute('aria-current', 'location'); else links[id].removeAttribute('aria-current');
+        });
+      }
+      window.addEventListener('scroll', setActive, { passive: true });
+      window.addEventListener('resize', setActive);
+      setActive();
+    })();
+  </script>
 
-
-  <!-- Load KaTeX -->
-  <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/KaTeX/0.9.0/katex.min.css">
-  <script src="//cdnjs.cloudflare.com/ajax/libs/KaTeX/0.9.0/katex.min.js"></script>
-  <script src="/assets/js/katex.js"></script>
-
-
-
-
-  <!-- Include custom icon fonts -->
-  <link rel="stylesheet" href="/assets/css/fontawesome-all.min.css">
-  <link rel="stylesheet" href="/assets/css/academicons.min.css">
-
-  <!-- Google Analytics -->
+  <!-- Google Analytics (legacy) -->
   <script>
     (function (i, s, o, g, r, a, m) {
       i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () {
@@ -459,8 +434,6 @@
     ga('create', 'UA-27273977-1', 'auto');
     ga('send', 'pageview');
   </script>
-
-
 </body>
 
 </html>
